@@ -1,0 +1,589 @@
+
+:root {
+  font-family: "Noto Sans JP", "Yu Gothic", sans-serif;
+  color: #4e5b50;
+  background: #f7f4ed;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  font-optical-sizing: auto;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button {
+  font: inherit;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+.top-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 28px 24px 20px;
+  overflow: hidden;
+}
+
+.site-header {
+  width: 100%;
+  max-width: 960px;
+  text-align: center;
+}
+
+.site-logo {
+  color: #718775;
+  font-family: Georgia, serif;
+  font-size: 28px;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+}
+
+.hero-section {
+  width: 100%;
+  max-width: 680px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 48px 0;
+}
+
+.eyebrow {
+  margin: 0 0 24px;
+  color: #a58c8a;
+  font-family: Georgia, serif;
+  font-size: 12px;
+  letter-spacing: 0.18em;
+}
+
+h1 {
+  margin: 0;
+  color: #536b58;
+  font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+  font-size: clamp(32px, 6vw, 54px);
+  font-weight: 500;
+  line-height: 1.6;
+  letter-spacing: 0.04em;
+}
+
+h1 span {
+  color: #bd8e91;
+}
+
+.description {
+  margin: 28px 0;
+  color: #777b70;
+  font-size: 14px;
+  line-height: 2.1;
+  letter-spacing: 0.04em;
+}
+
+.hero-illustration {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  margin: 8px 0 32px;
+  color: #9aa88e;
+  font-size: 30px;
+}
+
+.flower {
+  color: #d6a3a1;
+}
+
+.leaf {
+  font-size: 26px;
+}
+
+.sun {
+  color: #c5a66f;
+}
+
+.start-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  width: min(100%, 300px);
+  padding: 17px 28px;
+  border: none;
+  border-radius: 999px;
+  background: #718775;
+  color: #fffdf8;
+  font-size: 15px;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.start-button:hover {
+  background: #5d735f;
+  transform: translateY(-2px);
+}
+
+.start-button:focus-visible {
+  outline: 3px solid #bd8e91;
+  outline-offset: 4px;
+}
+
+.duration {
+  margin: 16px 0 0;
+  color: #99998d;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+}
+
+.site-footer {
+  text-align: center;
+  color: #a19c8e;
+}
+
+.site-footer p {
+  margin: 0 0 8px;
+  font-family: Georgia, serif;
+  font-size: 13px;
+  letter-spacing: 0.08em;
+}
+
+.site-footer small {
+  font-size: 11px;
+}
+
+@media (max-width: 480px) {
+  .top-page {
+    padding: 24px 20px 18px;
+  }
+
+  .hero-section {
+    padding: 40px 0;
+  }
+
+  .eyebrow {
+    font-size: 10px;
+  }
+
+  .description {
+    font-size: 13px;
+  }
+}
+
+/* 診断画面 */
+
+.quiz-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 28px 24px;
+}
+
+.quiz-header {
+  width: 100%;
+  max-width: 680px;
+  text-align: center;
+}
+
+.quiz-section {
+  width: 100%;
+  max-width: 600px;
+  margin: auto;
+  padding: 48px 0;
+  text-align: center;
+}
+
+.progress {
+  color: #a58c8a;
+  font-family: Georgia, serif;
+  font-size: 13px;
+  letter-spacing: 0.15em;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 5px;
+  margin: 20px 0 56px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #e8e5dc;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: #718775;
+  transition: width 0.3s;
+}
+
+.question-label {
+  color: #a58c8a;
+  font-size: 13px;
+  letter-spacing: 0.08em;
+}
+
+.question-text {
+  min-height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 24px 0 48px;
+  color: #536b58;
+  font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+  font-size: clamp(22px, 4vw, 30px);
+  font-weight: 500;
+  line-height: 1.8;
+}
+
+.answer-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: min(100%, 380px);
+  margin: 0 auto;
+}
+
+.answer-buttons button {
+  padding: 17px;
+  border: 1px solid #d8d9ce;
+  border-radius: 999px;
+  background: #fffdf8;
+  color: #536b58;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.answer-buttons button:hover,
+.answer-buttons button.selected {
+  border-color: #718775;
+  background: #e8eee6;
+}
+
+.navigation {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  width: min(100%, 380px);
+  margin: 48px auto 0;
+}
+
+.navigation button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 999px;
+  background: transparent;
+  color: #718775;
+  cursor: pointer;
+}
+
+.navigation button:disabled {
+  color: #c5c4bc;
+  cursor: not-allowed;
+}
+
+.navigation #next-button {
+  background: #718775;
+  color: white;
+}
+
+.navigation #next-button:disabled {
+  background: #d8d9ce;
+}
+
+@media (max-width: 480px) {
+  .quiz-section {
+    padding: 36px 0;
+  }
+
+  .progress-bar {
+    margin-bottom: 40px;
+  }
+}
+
+/* 診断結果画面 */
+
+.result-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 28px 24px 20px;
+}
+
+.result-section {
+  width: 100%;
+  max-width: 600px;
+  margin: auto;
+  padding: 48px 0;
+  text-align: center;
+}
+
+.result-heading {
+  margin: 12px 0 32px;
+  color: #536b58;
+  font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+  font-size: 32px;
+  font-weight: 500;
+}
+
+.result-type-card {
+  padding: 36px 24px;
+  border: 1px solid #e4e2d8;
+  border-radius: 20px;
+  background: #fffdf8;
+}
+
+.result-label {
+  margin: 0 0 12px;
+  color: #a58c8a;
+  font-size: 13px;
+  letter-spacing: 0.08em;
+}
+
+.result-main-type {
+  margin: 0;
+  color: #718775;
+  font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+  font-size: clamp(25px, 5vw, 36px);
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+.result-description {
+  margin: 20px 0 0;
+  color: #777b70;
+  font-size: 14px;
+  line-height: 2;
+}
+
+.result-subtype {
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid #e8e5dc;
+}
+
+.result-subtype h2 {
+  margin: 0;
+  color: #bd8e91;
+  font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+  font-size: 23px;
+  font-weight: 500;
+}
+
+.result-scores {
+  margin: 40px 0;
+  padding: 28px 24px;
+  border-radius: 20px;
+  background: #f0eee6;
+  text-align: left;
+}
+
+.result-scores h2 {
+  margin: 0 0 24px;
+  color: #536b58;
+  font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.result-score-row {
+  margin-top: 20px;
+}
+
+.result-score-heading {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  color: #536b58;
+  font-size: 13px;
+}
+
+.result-score-bar {
+  height: 8px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #deded3;
+}
+
+.result-score-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: #879b85;
+  transition: width 0.4s;
+}
+
+.result-page .start-button {
+  margin: 0 auto;
+}
+
+@media (max-width: 480px) {
+  .result-section {
+    padding: 36px 0;
+  }
+
+  .result-type-card {
+    padding: 28px 18px;
+  }
+
+  .result-scores {
+    padding: 24px 18px;
+  }
+}
+
+/* 3タイプ以上が同率1位の特別結果 */
+
+.special-result-title {
+  margin: 12px 0;
+  color: #718775;
+  font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+  font-size: clamp(24px, 5vw, 32px);
+  font-weight: 500;
+}
+
+.special-result-page .result-type-card {
+  background: #fbf7f2;
+  border-color: #e8dcd7;
+}
+
+/* 全タイプ0点の隠しページ */
+
+.secret-page {
+  background:
+    radial-gradient(circle at 20% 25%, #f1e8e5 0, transparent 25%),
+    radial-gradient(circle at 80% 75%, #e7ede4 0, transparent 25%),
+    #f7f4ed;
+}
+
+.secret-section {
+  max-width: 520px;
+}
+
+.secret-character {
+  width: 120px;
+  height: 120px;
+  display: flex;
+  flex-wrap: wrap;
+  align-content: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 24px auto;
+  border: 2px dashed #bd8e91;
+  border-radius: 42% 58% 55% 45% / 50% 42% 58% 50%;
+  background: #fffdf8;
+  color: #718775;
+  font-size: 28px;
+  transform: rotate(-5deg);
+  animation: secret-wobble 3s ease-in-out infinite;
+}
+
+.secret-mouth {
+  width: 100%;
+  text-align: center;
+  font-size: 22px;
+  line-height: 0.5;
+}
+
+.secret-status {
+  margin: 20px 0;
+  color: #bd8e91;
+  font-family: Georgia, serif;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+}
+
+.secret-page .result-heading {
+  font-size: 36px;
+}
+
+.secret-page .result-type-card {
+  border-style: dashed;
+  border-color: #d8c5c2;
+  background: #fffaf7;
+}
+
+.secret-note {
+  margin: 28px 0;
+  color: #99998d;
+  font-size: 13px;
+}
+
+@keyframes secret-wobble {
+  0%, 100% {
+    transform: rotate(-5deg) translateY(0);
+  }
+  50% {
+    transform: rotate(5deg) translateY(-5px);
+  }
+}
+
+/* TOPページ追加 */
+
+.top-subtitle {
+  margin: 0;
+  color: #536b58;
+  font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+  font-size: 21px;
+  font-weight: 500;
+}
+
+.top-introduction {
+  margin: 12px 0 28px;
+  color: #777b70;
+  font-size: 13px;
+  line-height: 2;
+}
+
+/* ロゴをボタンとして使用 */
+
+.logo-button {
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: #718775;
+  font-family: Georgia, serif;
+  font-size: 28px;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+}
+
+.logo-button:hover {
+  color: #536b58;
+}
+
+.logo-button:focus-visible {
+  outline: 2px solid #bd8e91;
+  outline-offset: 5px;
+  border-radius: 4px;
+}
+/* 結果画面のサブボタン */
+.sub-button {
+  display: block;
+  width: min(100%, 300px);
+  margin: 16px auto 0;
+  padding: 17px 28px;
+  border: 1px solid #a8b7a8;
+  border-radius: 999px;
+  background: #fffdf8;
+  color: #718775;
+  font-size: 15px;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.sub-button:hover {
+  background: #edf1e9;
+}
