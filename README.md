@@ -20,6 +20,15 @@
 ```bash
 npm install
 npm run dev
+- Hosting: AWS Lightsail
+- OS: Ubuntu 24.04
+- Web Server: Nginx
+- Domain: https://i-am-i.dev/
+- DNS: Cloudflare
+- HTTPS: Let's Encrypt
+- Certificate management: Certbot
+- Redirect: HTTP → HTTPS
+- Canonical URL: https://i-am-i.dev/
 ```
 
 ## Production Build
